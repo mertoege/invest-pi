@@ -13,17 +13,17 @@
   },
   "git": {
     "branch": "main",
-    "commit": "c9a91419",
+    "commit": "9c36e77e",
     "dirty": false
   },
   "hardware": {
-    "cpu_temp_c": 60.05,
+    "cpu_temp_c": 61.7,
     "disk_pct": 34,
-    "load_1min": 0.1,
-    "mem_pct": 37
+    "load_1min": 0.01,
+    "mem_pct": 39
   },
   "last_runs": {
-    "run_strategy": "Mon 2026-12-14 12:00:24 CET",
+    "run_strategy": null,
     "sync_positions": "Mon 2026-12-14 12:35:06 CET",
     "track_outcomes": "Mon 2026-12-14 02:30:04 CET"
   },
@@ -42,5 +42,5 @@
     "strategy": "active",
     "sync": "active"
   },
-  "timestamp_utc": "2026-12-14T11:57:55"
+  "timestamp_utc": "2026-12-14T12:00:00"
 }
