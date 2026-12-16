@@ -1,30 +1,30 @@
 {
   "equity": {
-    "as_of": "2026-12-16 01:40:06",
-    "cash_eur": 21677.72,
-    "cash_usd": 23289.34,
+    "as_of": "2026-12-16 02:35:05",
+    "cash_eur": 1109.56,
+    "cash_usd": 1192.05,
     "fx_rate": 0.9308,
     "open_positions": 10,
-    "positions_value_eur": 63538.49,
-    "positions_value_usd": 68262.23,
-    "source": "ai_swing",
-    "total_eur": 85216.2,
-    "total_usd": 91551.57
+    "positions_value_eur": 73446.44,
+    "positions_value_usd": 78906.79,
+    "source": "paper",
+    "total_eur": 74556.0,
+    "total_usd": 80098.84
   },
   "git": {
     "branch": "main",
-    "commit": "7ae08cbd",
+    "commit": "d7113f1a",
     "dirty": false
   },
   "hardware": {
-    "cpu_temp_c": 59.5,
+    "cpu_temp_c": 58.4,
     "disk_pct": 34,
-    "load_1min": 0.19,
+    "load_1min": 0.09,
     "mem_pct": 38
   },
   "last_runs": {
     "run_strategy": "Tue 2026-12-15 21:00:08 CET",
-    "sync_positions": "Wed 2026-12-16 02:35:05 CET",
+    "sync_positions": "Wed 2026-12-16 03:35:06 CET",
     "track_outcomes": "Wed 2026-12-16 02:30:25 CET"
   },
   "predictions": {
@@ -42,5 +42,5 @@
     "strategy": "active",
     "sync": "active"
   },
-  "timestamp_utc": "2026-12-16T02:33:14"
+  "timestamp_utc": "2026-12-16T02:35:22"
 }
