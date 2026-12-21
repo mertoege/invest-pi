@@ -13,17 +13,17 @@
   },
   "git": {
     "branch": "main",
-    "commit": "b82aebab",
+    "commit": "b1d0d259",
     "dirty": false
   },
   "hardware": {
-    "cpu_temp_c": 57.85,
+    "cpu_temp_c": 62.8,
     "disk_pct": 34,
-    "load_1min": 0.3,
-    "mem_pct": 38
+    "load_1min": 0.33,
+    "mem_pct": 43
   },
   "last_runs": {
-    "run_strategy": "Mon 2026-12-21 12:00:14 CET",
+    "run_strategy": "Mon 2026-12-21 13:00:08 CET",
     "sync_positions": "Mon 2026-12-21 12:35:05 CET",
     "track_outcomes": "Mon 2026-12-21 02:30:16 CET"
   },
@@ -32,7 +32,7 @@
     "incorrect": 2641,
     "last_24h": 2,
     "last_7d": 2,
-    "pending": 14,
+    "pending": 13,
     "total": 60118
   },
   "services": {
@@ -42,5 +42,5 @@
     "strategy": "active",
     "sync": "active"
   },
-  "timestamp_utc": "2026-12-21T11:58:22"
+  "timestamp_utc": "2026-12-21T12:00:32"
 }
